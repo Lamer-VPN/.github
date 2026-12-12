@@ -1,2 +1,1 @@
-# .github
-🌐 Lamer VPN organization profile
+Nothing cool here right now :(
